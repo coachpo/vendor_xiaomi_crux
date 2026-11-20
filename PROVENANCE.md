@@ -62,7 +62,7 @@ libutils, and liblog. This symbol/dependency check does not establish runtime
 ABI or modem firmware compatibility.
 
 The loader reads the existing `/vendor/firmware_mnt/image/sdx50m` images and modem
-EFS partitions. It does not add a firmware payload to the OTA or update ABL/XBL.
+EFS partitions. It does not add a firmware payload to the signed TWRP ZIP or update ABL/XBL.
 The device tree supplies the service declaration; matching Qualcomm SELinux
 policy provides its executable, ESOC, MHI, firmware, and EFS labels. Boot and modem
 registration must be tested with the retained Crux stock firmware.
